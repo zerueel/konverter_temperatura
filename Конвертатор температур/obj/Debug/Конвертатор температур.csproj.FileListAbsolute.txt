@@ -1,0 +1,10 @@
+C:\Users\aleks\Desktop\Конвертатор температур\bin\Debug\Конвертатор температур.exe.config
+C:\Users\aleks\Desktop\Конвертатор температур\bin\Debug\Конвертатор температур.exe
+C:\Users\aleks\Desktop\Конвертатор температур\bin\Debug\Конвертатор температур.pdb
+C:\Users\aleks\Desktop\Конвертатор температур\obj\Debug\Конвертатор температур.csproj.AssemblyReference.cache
+C:\Users\aleks\Desktop\Конвертатор температур\obj\Debug\Конвертатор_температур.Form1.resources
+C:\Users\aleks\Desktop\Конвертатор температур\obj\Debug\Конвертатор_температур.Properties.Resources.resources
+C:\Users\aleks\Desktop\Конвертатор температур\obj\Debug\Конвертатор температур.csproj.GenerateResource.cache
+C:\Users\aleks\Desktop\Конвертатор температур\obj\Debug\Конвертатор температур.csproj.CoreCompileInputs.cache
+C:\Users\aleks\Desktop\Конвертатор температур\obj\Debug\Конвертатор температур.exe
+C:\Users\aleks\Desktop\Конвертатор температур\obj\Debug\Конвертатор температур.pdb
